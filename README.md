@@ -65,11 +65,6 @@ CleanPro is a portfolio and development project demonstrating Flutter app develo
 
 ## App Screenshots
 
-### Home Screen
-![CleanPro Home Screen](assets/screenshots/home.jpg)
-
-### Service Details
-![Carpet Cleaning Details](assets/screenshots/service-details.jpg)
-
-### Quote Request Form
-![Quote Request Form](assets/screenshots/quote-form.jpg)
+| Home Screen | Service Details | Quote Request |
+|:---:|:---:|:---:|
+| <img src="assets/screenshots/home.jpg" width="220"/> | <img src="assets/screenshots/service-details.jpg" width="220"/> | <img src="assets/screenshots/quote-form.jpg" width="220"/> |
