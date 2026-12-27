@@ -41,6 +41,15 @@ This project is also a practical learning experience in AI-native development.
 
 I use an AI coding agent to support implementation, explore architecture and UI solutions, and iteratively improve the application while reviewing and testing the generated code.
 
+## My Role & AI Workflow
+
+- Defined the business requirements and application features
+- Used OpenCode as an AI coding agent to support implementation
+- Iteratively developed UI components and application functionality
+- Reviewed AI-generated code and validated changes through testing
+- Used Git and GitHub to manage source code and track development progress
+- Combined domain knowledge with AI-assisted software development
+
 ## Roadmap
 
 - [x] Initial Flutter project setup
