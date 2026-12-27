@@ -1,17 +1,64 @@
-# cleanpro
+# CleanPro – Cleaning Services Mobile App
 
-A new Flutter project.
+🚧 Work in Progress
 
-## Getting Started
+CleanPro is a Flutter mobile application prototype for a professional cleaning business, developed with the support of an AI coding agent.
 
-This project is a starting point for a Flutter application.
+The project explores how AI-assisted development can turn a business idea into a working mobile application while combining practical business needs with modern software development.
 
-A few resources to get you started if this is your first Flutter project:
+## Project Status
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+The application is currently under active development.
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+The current version includes a functional UI prototype and basic user interactions. Backend integration, real booking submission, and further business functionality are planned for future development.
+
+## Features
+
+- Modern mobile-first UI built with Flutter and Material 3
+- Home screen with service overview and pricing
+- Cleaning service categories:
+  - Carpet cleaning
+  - Upholstery cleaning
+  - Car detailing
+- Service details screen
+- Quote request form with basic input validation
+- Custom branding and application launcher icon
+- Bottom navigation structure
+- Responsive UI design
+
+## Tech Stack
+
+- Flutter
+- Dart
+- Material 3
+- Android
+- Git & GitHub
+- OpenCode – AI-assisted development
+
+## Development Approach
+
+This project is also a practical learning experience in AI-native development.
+
+I use an AI coding agent to support implementation, explore architecture and UI solutions, and iteratively improve the application while reviewing and testing the generated code.
+
+## Roadmap
+
+- [x] Initial Flutter project setup
+- [x] Home screen and service cards
+- [x] Custom branding and app icon
+- [x] Service details screen
+- [x] Quote request form prototype
+- [x] GitHub repository setup
+- [ ] Backend integration
+- [ ] Quote request submission
+- [ ] Business owner notification
+- [ ] Further UI and UX improvements
+- [ ] Preparation for Google Play release
+
+## Purpose
+
+CleanPro is a portfolio and development project demonstrating Flutter app development, AI-assisted coding, iterative prototyping, and translating real business needs into software solutions.
+
+---
+
+**Project status: Work in Progress**
